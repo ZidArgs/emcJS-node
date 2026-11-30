@@ -8,7 +8,7 @@ const ArgvHandler = {
         }
     },
     get(key) {
-        return ARGV.get(key)
+        return ARGV.get(key);
     }
 };
 
