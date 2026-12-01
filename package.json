@@ -3,7 +3,7 @@
   "version": "0.0.3",
   "description": "Utilities for nodejs",
   "author": "Denis Weiß (ZidArgs)",
-  "license": "MIT",
+  "license": "LGPL-3.0",
   "homepage": "https://github.com/ZidArgs/emcJS-node",
   "repository": {
     "type": "git",
